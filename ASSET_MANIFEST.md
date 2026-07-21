@@ -34,6 +34,12 @@ All delivered files are derived copies. Original desktop and NovaRuntime files w
 | `assets/images/aethercell-world-concept-1600.webp` | supplied ChatGPT reference image | Large desktop hero/full gallery | 1600 × 900 WebP |
 | `assets/images/aethercell-open-graph-1200x630.jpg` | supplied ChatGPT reference + `ACQ Icon.png` | Open Graph / social link preview with approved project text | 1200 × 630 JPEG |
 
+## Creator image
+
+| Website file | Derived from | Role | Dimensions / format |
+| --- | --- | --- | --- |
+| `assets/images/creators/iteracat-640.webp` | owner-provided `Iteracat.png` | Public developer portrait for Iteracat on `about.html`; not an Aethercell brand mark, favicon or navigation avatar | 640 × 640 WebP |
+
 ## Screenshots
 
 `assets/screenshots/` is intentionally empty in this preparation state. No existing NovaRuntime screenshots were found and no live prototype capture was authorized. Future screenshots must follow the labeling and approval rules in `ASSET_INVENTORY.md` and `PUBLICATION_CHECKLIST.md`.
@@ -43,5 +49,6 @@ All delivered files are derived copies. Original desktop and NovaRuntime files w
 - Resampling: Lanczos.
 - WebP: lossy quality 80–86 depending on target size; method 6.
 - Social JPEG: quality 90, optimized, progressive.
+- Iteracat portrait WebP: quality 88, method 6.
 - Original source files remain outside the website repository.
 - No source path is referenced at website runtime.

@@ -1,66 +1,58 @@
-# Legal and owner inputs required before publication
+# Remaining legal and publication checks
 
-This is a preparation checklist, not legal advice. The imprint and privacy pages must not be published until every applicable item is supplied, checked for the actual operator and jurisdiction, and incorporated into the site.
+This is a preparation checklist, not legal advice. Confirmed identity data has been incorporated into the local website. The remaining items concern legal applicability, the final hosting setup and release approval.
 
-## Required owner identity decisions
+## Confirmed owner information
 
-1. **Public developer pseudonym** — final value for `[DEVELOPER_PSEUDONYM]`, or a decision to omit a pseudonym where legally and editorially appropriate.
-2. **Legal operator name** — exact value for `[LEGAL_NAME]`.
-3. **Serviceable legal address** — complete value for `[LEGAL_ADDRESS]`; confirm what may lawfully and safely be published.
-4. **Public contact email** — monitored address for `[CONTACT_EMAIL]`.
-5. **Studio/company status** — whether `[STUDIO_NAME_IF_CONFIRMED]` remains omitted, becomes a non-legal brand, or is a registered entity. Do not publish “Rech Interactive” as an existing company without confirmation.
-6. **Operator type and country/jurisdiction** — individual, sole trader, partnership, company or other form; country/state of establishment/residence as applicable.
+- Legal operator and responsible person: **Mike Rech**
+- Address: **Pariser Straße 1, 53117 Bonn, Germany**
+- Public contact email: **contact@aethercellgame.com**
+- Public developer identity: **Iteracat**
+- Project account: **AethercellGame**
+- Community abbreviation: **ACQ**
+- Project/studio label: **Rech Interactive**
 
-## Business and imprint inputs, if applicable
+`Rech Interactive` is used only as a project/studio label. The website does not describe it as a registered company, separate legal entity or confirmed legal form.
 
-Confirm with appropriate legal advice whether the final site requires any of the following:
+## Remaining imprint review
 
-- authorized representative(s);
-- business or commercial register name and registration number;
-- VAT identification number and/or other tax identification that must be published;
-- professional title, supervising authority or professional rules;
-- telephone number or another rapid direct contact method;
-- person responsible for editorial content and their address;
-- consumer dispute-resolution platform/body information or a non-participation statement;
-- other country-specific ecommerce, media or game-project disclosures.
+Before publication, obtain jurisdiction-appropriate advice on whether the operator's actual activities require any additional information, including:
 
-## Privacy inputs
+- commercial or company register details;
+- VAT identification or other tax information;
+- telephone or another rapid contact method;
+- consumer dispute-resolution information;
+- professional, representative or editorial-responsibility details beyond those already stated;
+- any other disclosure triggered by the operator's final business status or the site's actual purpose.
 
-1. Exact hosting account/operator relationship for GitHub Pages.
-2. Final hosting and server-log facts, including purposes, data categories, recipients and retention where available.
-3. Applicable legal bases for hosting, security logs and contact processing.
-4. International-transfer information and safeguards, if applicable.
-5. Data-subject rights wording appropriate to the controller's jurisdiction.
-6. Competent data-protection supervisory authority.
-7. Contact-email retention and deletion process.
-8. Whether a data processing agreement or other provider agreement is required/available.
-9. Final HTTPS and domain configuration.
-10. Confirmation that no analytics, cookies, forms, remote fonts, automatic embeds or new third-party requests were added after this review.
+Do not add register, tax, company-form or dispute-resolution statements unless they are confirmed to apply.
 
-## Asset and intellectual-property inputs
+## Remaining privacy review
 
-For each of the three source images listed in `ASSET_INVENTORY.md`, confirm:
+1. Confirm that GitHub Pages is the final hosting provider and record the exact account/operator relationship.
+2. Check GitHub's then-current Pages and privacy information at publication time.
+3. Confirm the legal basis, recipients, retention and any international-transfer information for hosting access logs.
+4. Confirm the legal basis and practical retention process for direct email enquiries.
+5. Confirm the competent supervisory authority and final data-subject-rights wording.
+6. Verify that HTTPS is active on the final domain.
+7. Recheck that no analytics, cookies, forms, remote fonts, automatic embeds or other third-party requests were added.
 
-- creator/source and generation method;
-- ownership or license chain;
-- terms applicable to commercial/promotional website use;
-- permission to modify, crop, compress and use in social previews/favicons;
-- final public approval of the exact derivatives;
-- whether AI-generation disclosure or internal documentation is required;
-- approved alt text and material label;
-- canonical status of `ACQ Icon.png` as the official seven-color emblem.
+## Asset and intellectual-property review
+
+- Complete the final owner/rightsholder approval record for the Aethercell emblem, channel artwork, conceptual landscape and their derived files.
+- Retain the conceptual/not-gameplay labeling for the landscape.
+- The owner has approved `Iteracat.png` for the scoped public developer portrait. Its detailed creator/generation provenance should still be retained or documented if available.
+- Keep the Iteracat portrait separate from the official Aethercell emblem, favicon, wordmark and navigation identity.
 
 ## Publication record
 
 Before going live, record:
 
-- approver name/role;
-- approval date;
-- legal review date and scope;
-- approved developer identity;
-- approved operator and contact data;
+- approver name and role;
+- approval date and legal-review scope;
 - approved asset list;
-- repository commit hash released;
-- final privacy/imprint revision date.
+- release commit hash;
+- final hosting and domain configuration;
+- final privacy/imprint review date.
 
-All visible internal warnings and placeholder tokens must be removed only after their replacements are verified. A repository-wide search for `[`-style placeholders is required immediately before publication.
+Immediately before publication, run a repository-wide placeholder search and verify the final public pages against the actual deployed configuration.

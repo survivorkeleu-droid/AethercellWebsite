@@ -60,7 +60,7 @@ Technical naming audit:
 - page titles, descriptions, Open Graph fields, technical accessibility text, manifest data, image alt text and URLs use `Aethercell: Equilibrium` or the ASCII `aethercell` slug;
 - no technical head field or image alt text contains `Æthercell`.
 
-The only visible placeholder tokens remain in `imprint.html` and `privacy.html`. Those legal drafts were inspected but not edited.
+At the time of this review, the only visible placeholder tokens remained in `imprint.html` and `privacy.html`. Those legal drafts were inspected but not edited in that pass.
 
 ### Favicon comparison
 
@@ -76,3 +76,18 @@ Assessment at native size:
 - 48 × 48: the core, seven outer nodes and connecting structure are clearly recognizable.
 
 External links point consistently to `https://www.youtube.com/@AethercellGame` and `https://aethercellgame.itch.io/`. Automated content confirmation reached the YouTube consent page and the itch.io Cloudflare gate, so a final manual signed-out click check is still recommended before publication.
+
+## Public identity and legal content review — 2026-07-21
+
+The owner-confirmed public identity and operator details were integrated after the earlier pre-publication pass. About, Imprint, Privacy and the shared footer were rendered again at 375 × 667 and 1366 × 768 through the local HTTP build.
+
+Review observations:
+
+- no horizontal overflow, broken image, duplicate H1, public placeholder token or browser console warning/error was detected;
+- the Iteracat portrait loaded at its intended 640 × 640 intrinsic size and remained separate from the site emblem, wordmark, favicon and navigation;
+- the mobile footer kept `contact@aethercellgame.com` fully inside the viewport and displayed the Iteracat / Rech Interactive attribution;
+- Imprint displays the confirmed operator and address, and identifies Rech Interactive only as a project/studio label, not as a separate registered company or legal entity;
+- Privacy states the current static-site scope, direct-email handling and planned GitHub Pages access-data context, with official provider and supervisory-authority links;
+- the final hosting configuration, legal basis, retention details, HTTPS state and any status-dependent legal disclosures still require confirmation before publication.
+
+Local screenshots for this pass are stored in the ignored `review/` workspace output only and are not intended for publication.

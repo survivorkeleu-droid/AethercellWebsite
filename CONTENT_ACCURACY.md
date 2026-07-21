@@ -18,10 +18,12 @@ This document separates verified current work from long-term direction. It is a 
 | Visual wordmark | Æthercell: Equilibrium | Used in header/hero/footer display |
 | Community abbreviation | ACQ | Used only in manifest/operational context where useful |
 | Project account | AethercellGame | Used for YouTube and itch.io links |
+| Public developer identity | Iteracat | Used on the About page, in the imprint and as a restrained footer attribution |
+| Legal operator / responsible person | Mike Rech | Used in the imprint, privacy notice and About context |
+| Public contact | contact@aethercellgame.com | Used consistently as a `mailto:` contact |
+| Project/studio label | Rech Interactive | Presented only as a project/studio label, not as a separate registered legal entity |
 | Former working title | Nova Living RPG | Not presented as a current public name |
 | Technical runtime name | NovaRuntime | Used only in internal project documents, not mass-renamed |
-| Developer identity | Not yet canonical | No personal pseudonym is asserted |
-| Possible future studio name | Not confirmed | Not presented publicly as an existing company or studio |
 
 ## Verified current prototype claims
 
@@ -63,6 +65,10 @@ The following may be described only as goals, design direction or intended behav
 - No image may be called “in-engine” or “current prototype screenshot” unless it is directly captured from the current repository state and the exact frame is approved.
 - Dates and prototype versions must be added only when verified and approved for public display.
 
-## Names intentionally not asserted
+## Identity boundaries
 
-The website does not use `Iteracat`, `SurvivorKeleu` or `MikeACQ` as a binding developer identity. `Rech Interactive` is not presented as an existing entity.
+- `Iteracat` is the confirmed public developer identity.
+- `Mike Rech` is the confirmed legal operator and responsible person for the website.
+- `Rech Interactive` is the confirmed project/studio label. The website does not describe it as a registered company, separate legal entity or confirmed legal form.
+- `AethercellGame` remains the project account name for YouTube and itch.io.
+- `SurvivorKeleu` and `MikeACQ` are not used as public developer identities.

@@ -6,12 +6,12 @@ The current repository is intentionally **not approved for publication or indexi
 
 ## 1. Owner decisions and legal readiness
 
-- [ ] Complete every applicable item in `LEGAL_INPUTS_REQUIRED.md`.
-- [ ] Replace `[DEVELOPER_PSEUDONYM]`, `[LEGAL_NAME]`, `[LEGAL_ADDRESS]`, `[CONTACT_EMAIL]`, `[STUDIO_NAME_IF_CONFIRMED]` and `[TO_BE_SET_AT_PUBLICATION]`.
-- [ ] Remove the “INTERNAL DRAFT — DO NOT PUBLISH” banners only after the pages are complete.
+- [ ] Complete every applicable remaining item in `LEGAL_INPUTS_REQUIRED.md`.
+- [x] Incorporate the confirmed operator name, address, contact email, developer identity and project/studio label.
+- [x] Remove public placeholder tokens and internal draft banners from the imprint and privacy notice.
 - [ ] Obtain appropriate legal review for imprint and privacy content in the actual jurisdiction.
-- [ ] Confirm the actual website operator and responsible contact.
-- [ ] Confirm whether a studio/company name may be used and in what legal form.
+- [x] Confirm the website operator and responsible contact: Mike Rech / contact@aethercellgame.com.
+- [x] Confirm Rech Interactive as a project/studio label only, without claiming a separate registered legal entity.
 
 ## 2. Content accuracy
 
@@ -25,6 +25,7 @@ The current repository is intentionally **not approved for publication or indexi
 ## 3. Asset release
 
 - [ ] Complete the owner/rightsholder approval column in `ASSET_INVENTORY.md`.
+- [x] Add the owner-approved Iteracat developer portrait to the About page and keep it separate from official project branding.
 - [ ] Confirm `ACQ Icon.png` is the approved canonical emblem.
 - [ ] Confirm public promotional use of the ChatGPT-generated conceptual landscape.
 - [ ] Approve the exact favicon, crop, watermark, WebP variants and Open Graph card.
