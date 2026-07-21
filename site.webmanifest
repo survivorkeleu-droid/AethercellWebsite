@@ -1,0 +1,13 @@
+{
+  "name": "Aethercell: Equilibrium",
+  "short_name": "ACQ",
+  "description": "A Living World RPG — early prototype in development.",
+  "start_url": "./index.html",
+  "display": "browser",
+  "background_color": "#050a09",
+  "theme_color": "#08110f",
+  "icons": [
+    {"src": "assets/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
