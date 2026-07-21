@@ -2,6 +2,7 @@
 review/*.png
 review/*.jpg
 review/*.webp
+review/favicon-comparison.html
 
 # Local server and tool residue
 .DS_Store

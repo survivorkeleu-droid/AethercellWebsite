@@ -47,3 +47,32 @@ Automated browser observations:
 Visual inspection covered 320 px phone, 375 px phone, 768 px tablet, 1366 px desktop and the JavaScript-free phone capture. The 1920 px capture was generated and passed the same automated checks.
 
 Issue found and fixed during review: the JavaScript-free mobile navigation initially allowed two long labels to crowd one another. The header/navigation flex behavior was adjusted so the fallback navigation receives a full row and two stable columns.
+
+## Final pre-publication review — 2026-07-21
+
+The eight public routes were checked again at 375 × 667 and 1366 × 768 through the local HTTP build. All pages have one H1, no heading-level jumps, no horizontal overflow, the same five-item primary navigation and a footer that remains readable at the mobile breakpoint. The 404 page now uses the shared responsive navigation control and standard footer.
+
+The home-page disclosure `Conceptual visual reference — not gameplay footage.` is a single DOM element. It remains absolutely positioned on desktop and becomes a static element in the Hero copy flow on phones, immediately before the primary action links.
+
+Technical naming audit:
+
+- visible header, Hero and footer wordmarks use `Æthercell: Equilibrium`;
+- page titles, descriptions, Open Graph fields, technical accessibility text, manifest data, image alt text and URLs use `Aethercell: Equilibrium` or the ASCII `aethercell` slug;
+- no technical head field or image alt text contains `Æthercell`.
+
+The only visible placeholder tokens remain in `imprint.html` and `privacy.html`. Those legal drafts were inspected but not edited.
+
+### Favicon comparison
+
+Local, ignored review artifacts:
+
+- `favicon-comparison.html`
+- `favicon-comparison-16-32-48.png`
+
+Assessment at native size:
+
+- 16 × 16: the turquoise core and colored outer-ring character remain recognizable; the exact count of seven outer nodes is not reliably distinguishable without magnification;
+- 32 × 32: the core and seven-part outer structure remain identifiable, with only fine connector detail softened;
+- 48 × 48: the core, seven outer nodes and connecting structure are clearly recognizable.
+
+External links point consistently to `https://www.youtube.com/@AethercellGame` and `https://aethercellgame.itch.io/`. Automated content confirmation reached the YouTube consent page and the itch.io Cloudflare gate, so a final manual signed-out click check is still recommended before publication.
