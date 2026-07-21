@@ -1,0 +1,19 @@
+# Local review outputs
+review/*.png
+review/*.jpg
+review/*.webp
+
+# Local server and tool residue
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+
+# Editor settings
+.idea/
+.vscode/
+
+# No dependency tree is required, but keep accidental installs out of Git.
+node_modules/

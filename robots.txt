@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# LOCAL PREPARATION STATE: remove the blanket disallow only after explicit
+# publication approval. noindex/robots rules are not access control.
