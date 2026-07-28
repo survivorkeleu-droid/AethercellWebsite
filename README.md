@@ -1,64 +1,42 @@
 # Aethercell: Equilibrium website
 
-Static, provider-independent preparation site for **Aethercell: Equilibrium** (`Æthercell: Equilibrium` in the visual wordmark).
+The public static website for **Aethercell: Equilibrium**, available at
+[`aethercellgame.com`](https://aethercellgame.com/).
 
-## Current state
+## Architecture
 
-- Local preparation only; not published.
-- All public pages contain `noindex, nofollow`.
-- `robots.txt` blocks crawling.
-- No cookies, analytics, forms, remote fonts, automatic embeds, framework, package manager, build step, backend or database.
-- No `CNAME` file is present.
-- Legal pages are visibly marked internal drafts and are not publication-ready.
+- Plain semantic HTML, CSS and JavaScript
+- Hosted with GitHub Pages and the custom apex domain
+- No framework, package manager, build step, backend or database
+- No project-operated analytics, cookies, forms, external fonts or automatic embeds
+- Responsive AVIF and WebP artwork with a JPEG fallback
 
-`noindex` and `robots.txt` are crawler instructions, not access control. Do not upload this repository to a public host until the publication checklist is complete.
+## Public pages
 
-## Pages
-
-- `index.html` — home
-- `vision.html` — design vision
-- `development.html` — selected verified milestones
-- `media.html` — labeled media gallery
-- `about.html` — neutral project description
-- `imprint.html` — internal imprint preparation
-- `privacy.html` — internal privacy preparation
+- `index.html` — game overview and development boundary
+- `vision.html` — long-term game design
+- `development.html` — playable prototype, active work and selected milestones
+- `media.html` — labeled key art, concept art and identity material
+- `about.html` — creator, motivation and project identity
+- `imprint.html` — operator and contact information
+- `privacy.html` — privacy information for the static GitHub Pages site
 - `404.html` — custom not-found page
 
 ## Local preview
 
-Run from the repository root with any simple static HTTP server. For example, with Python available:
+Run any static HTTP server from the repository root. For example:
 
 ```powershell
-Set-Location 'C:\Users\survi\Projects\AethercellWebsite'
 python -m http.server 8000
 ```
 
-If Python is exposed as `py` instead:
+Then open `http://localhost:8000/`.
 
-```powershell
-py -m http.server 8000
-```
+## Publishing principles
 
-Open `http://localhost:8000/`. Stop the server with `Ctrl+C`.
-
-Opening the HTML files directly may work for basic viewing, but the HTTP preview is the required verification path because it matches static hosting behavior more closely.
-
-## Maintenance rules
-
-1. Keep links and asset paths relative so both a project Pages URL and the custom domain can work.
-2. Preserve explicit labels for concept art, branding assets and prototype screenshots.
-3. Never present planned systems as completed features.
-4. Do not add external scripts, fonts, trackers, analytics, embeds, cookies or forms without a privacy and publication review.
-5. Do not add a `CNAME` until the repository exists, GitHub Pages is configured and the owner explicitly approves domain connection.
-6. Re-run link, HTML, responsive and accessibility checks after every material change.
-
-## Supporting documents
-
-- `ASSET_INVENTORY.md` — source candidates and provenance
-- `ASSET_MANIFEST.md` — delivered web variants
-- `CONTENT_ACCURACY.md` — claim/evidence boundary
-- `LEGAL_INPUTS_REQUIRED.md` — missing owner and legal inputs
-- `PUBLICATION_CHECKLIST.md` — required release gate
-- `GITHUB_PAGES_DEPLOYMENT.md` — later repository and Pages setup
-- `PORKBUN_DNS_SETUP.md` — later DNS setup
-- `review/README.md` — local visual review notes
+1. Keep asset and navigation paths relative so the static site remains portable.
+2. Clearly distinguish playable technical prototypes, active development and long-term vision.
+3. Label key art, concept art and identity artwork so it cannot be mistaken for gameplay.
+4. Keep the site usable without JavaScript; JavaScript is progressive enhancement only.
+5. Do not add trackers, remote fonts, embeds, storage or forms without updating the technical and privacy review.
+6. Re-run link, metadata, responsive, accessibility and browser checks after material changes.

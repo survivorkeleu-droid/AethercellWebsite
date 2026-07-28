@@ -3,117 +3,240 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#08110f">
-  <meta name="description" content="Selected verified development milestones for Aethercell: Equilibrium, from deterministic runtime foundations to the current Garden Lab prototype.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#153b57">
+  <meta name="description" content="A transparent look at Aethercell: Equilibrium in development: what is playable, what is being built, what changed and what remains uncertain.">
   <title>Development — Aethercell: Equilibrium</title>
   <link rel="canonical" href="https://aethercellgame.com/development.html">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aethercell: Equilibrium">
   <meta property="og:title" content="Development — Aethercell: Equilibrium">
-  <meta property="og:description" content="Selected milestones from runtime foundations to the current local Garden Lab prototype.">
+  <meta property="og:description" content="The playable technical prototype, current priorities, selected milestones and honest open problems.">
   <meta property="og:url" content="https://aethercellgame.com/development.html">
-  <meta property="og:image" content="https://aethercellgame.com/assets/images/aethercell-open-graph-1200x630.jpg">
+  <meta property="og:image" content="https://aethercellgame.com/assets/images/aethercell-color-world-1672.jpg">
+  <meta property="og:image:width" content="1672">
+  <meta property="og:image:height" content="941">
+  <meta property="og:image:alt" content="A traveler overlooking Aethercell's colorful fantasy world of gardens, settlements, rivers, ruins and luminous resonance points">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Development — Aethercell: Equilibrium">
+  <meta name="twitter:description" content="A clear boundary between Aethercell's current prototype, active work and long-term vision.">
+  <meta name="twitter:image" content="https://aethercellgame.com/assets/images/aethercell-color-world-1672.jpg">
   <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css?v=20260725b">
+  <script src="script.js?v=20260725b" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Aethercell: Equilibrium home"><img src="assets/icons/icon-48x48.png" width="48" height="48" alt=""><span class="brand-name">Æthercell: Equilibrium<small>A Living World RPG</small></span></a>
+      <a class="brand-link" href="index.html" aria-label="Aethercell: Equilibrium home"><img src="assets/icons/icon-48x48.png" width="48" height="48" alt=""><span class="brand-name">Æthercell: Equilibrium<small>A Living RPG</small></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation"><span></span></button>
       <nav class="site-nav" id="site-navigation" aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="vision.html">Vision</a></li><li><a href="development.html" aria-current="page">Development</a></li><li><a href="media.html">Media</a></li><li><a href="about.html">About</a></li></ul></nav>
     </div>
   </header>
 
   <main id="main-content">
-    <header class="page-hero">
+    <header class="page-hero development-hero">
       <div class="container">
-        <p class="eyebrow">Selected milestones</p>
-        <h1>Building the world from the inside out</h1>
-        <p class="lede">Development is still at an early prototype stage. This timeline highlights verified foundations and visible steps without presenting a complete commit history.</p>
+        <span class="status-label status-development">In active development</span>
+        <p class="eyebrow">Development journal</p>
+        <h1>Built in visible, testable steps</h1>
+        <p class="lede">Aethercell is an ambitious game made through deliberately small prototypes. This page separates what works today from what is being built and what still belongs to the wider design vision.</p>
         <dl class="project-facts">
-          <div><dt>Current phase</dt><dd>Early prototype</dd></div>
-          <div><dt>Visible laboratory</dt><dd>Local Garden Lab</dd></div>
+          <div><dt>Current phase</dt><dd>Technical prototype</dd></div>
+          <div><dt>Current access</dt><dd>Local PC playtests</dd></div>
           <div><dt>Public release date</dt><dd>Not announced</dd></div>
         </dl>
       </div>
     </header>
 
-    <section class="section" aria-labelledby="timeline-title">
-      <div class="container split">
-        <div>
-          <p class="eyebrow">Verified repository history</p>
-          <h2 id="timeline-title">A compact development path</h2>
-          <p class="lede">Dates refer to selected implementation milestones in the current project repository. They do not imply public releases.</p>
+    <nav class="section-nav" aria-label="Development sections">
+      <div class="container section-nav-inner">
+        <a href="#status">Status</a>
+        <a href="#prototype">Playable now</a>
+        <a href="#focus">Current focus</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#revisions">Revisions</a>
+        <a href="#method">Method</a>
+      </div>
+    </nav>
+
+    <section class="section intro-section" id="status" aria-labelledby="status-title" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">One project, three levels of certainty</p>
+            <h2 id="status-title">Read every feature in context.</h2>
+          </div>
+          <p class="lede">A functioning experiment is not a finished feature, and a design direction is not a promise. These labels appear throughout the site.</p>
         </div>
-        <ol class="timeline">
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-06">June 2026</time>
-            <div class="timeline-content"><h3>Runtime foundations</h3><p>A minimal path connected cell definitions, runtime state, save data and restoration. Versioned snapshots and compatibility checks established a base for later work.</p></div>
+        <div class="status-grid">
+          <article class="status-card prototype">
+            <span class="status-label status-prototype">Playable technical prototype</span>
+            <h3>Working locally today</h3>
+            <p>Connected systems that can be played and tested on a development PC. They remain rough, narrow and subject to revision.</p>
+          </article>
+          <article class="status-card development">
+            <span class="status-label status-development">In active development</span>
+            <h3>Being built or replaced</h3>
+            <p>Current implementation priorities with real work behind them, but without a guaranteed public date or final form.</p>
+          </article>
+          <article class="status-card vision">
+            <span class="status-label status-vision">Long-term vision</span>
+            <h3>The direction of the game</h3>
+            <p>Systems and experiences that guide present decisions. Their exact scope depends on what later prototypes prove.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="prototype" aria-labelledby="prototype-title" data-reveal>
+      <div class="container split-balanced">
+        <div>
+          <span class="status-label status-prototype">Playable technical prototype</span>
+          <p class="eyebrow">What can be tested now</p>
+          <h2 id="prototype-title">A connected Garden Lab with a persistent local state</h2>
+          <p class="lede">The current build is not publicly downloadable. In local playtests, it connects tile-based movement, autonomous activity, garden interactions and persistence into one continuous technical path.</p>
+          <p>Its value is not visual finish. It shows whether a player can enter a profile, move through the world, affect it, leave safely and return to a state the game can explain.</p>
+        </div>
+        <ul class="feature-ledger" aria-label="Currently playable prototype features">
+          <li><strong>Connected movement</strong><span>A player and autonomous inhabitants move across three linked lab areas.</span></li>
+          <li><strong>Shared action rules</strong><span>Player and inhabitant actions use the same authoritative resolution path.</span></li>
+          <li><strong>Garden interactions</strong><span>A bounded activity for testing action, time and world-state changes.</span></li>
+          <li><strong>Local identity</strong><span>A local profile with no online account or cloud dependency.</span></li>
+          <li><strong>Checkpoint persistence</strong><span>Validated local saving, restoration and continuation.</span></li>
+          <li><strong>Save and logout</strong><span>An explicit local exit path that returns to the profile selection after saving.</span></li>
+          <li><strong>Observation tools</strong><span>Development-only analytics and event views for understanding outcomes.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="focus" aria-labelledby="focus-title" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="status-label status-development">In active development</span>
+            <p class="eyebrow">Current priorities</p>
+            <h2 id="focus-title">Make the next minute of play believable.</h2>
+          </div>
+          <p class="lede">The present focus is a coherent, readable player experience—not a broad checklist of disconnected systems.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card"><span aria-hidden="true">01</span><h3>Character and animation</h3><p>Replace the technical figure with a believable character, stronger locomotion and a visual scale that supports the intended world.</p></article>
+          <article class="focus-card"><span aria-hidden="true">02</span><h3>Enemies and close combat</h3><p>Establish readable opponents, blocking, hits, damage and consequences before expanding combat variety.</p></article>
+          <article class="focus-card"><span aria-hidden="true">03</span><h3>The dual ring</h3><p>Refine a two-ring action language for physical choices, resonant magic and context without turning play into menu management.</p></article>
+          <article class="focus-card"><span aria-hidden="true">04</span><h3>Controller support</h3><p>Make movement, camera and action selection feel deliberate across keyboard, mouse and controller.</p></article>
+          <article class="focus-card"><span aria-hidden="true">05</span><h3>Feedback</h3><p>Connect animation, sound, impact, light and interface response so an action is understood before it is explained.</p></article>
+          <article class="focus-card"><span aria-hidden="true">06</span><h3>Living context</h3><p>Keep every visible addition compatible with persistence, observation and the longer-term simulation instead of staging a disposable demo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="milestones" aria-labelledby="milestones-title" data-reveal>
+      <div class="container timeline-layout">
+        <div class="timeline-intro">
+          <p class="eyebrow">Selected milestones</p>
+          <h2 id="milestones-title">Foundations before spectacle</h2>
+          <p class="lede">This is a curated development path rather than a release history. Each step records what it enabled and what it did not solve.</p>
+        </div>
+        <ol class="development-timeline">
+          <li>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article>
+              <p class="timeline-date">June 2026 · Runtime foundations</p>
+              <h3>A world state that can be trusted</h3>
+              <dl class="milestone-details">
+                <div><dt>Outcome</dt><dd>Versioned state, deterministic random streams and replayable simulation boundaries.</dd></div>
+                <div><dt>Learning</dt><dd>Visible features are easier to change when their results can be reproduced and inspected.</dd></div>
+                <div><dt>Open edge</dt><dd>Reliable foundations alone do not create an emotionally legible game.</dd></div>
+              </dl>
+            </article>
           </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-06-18">18–25 Jun</time>
-            <div class="timeline-content"><h3>Deterministic state and replay work</h3><p>Controlled random streams, exportable random state and replay checks improved the ability to reproduce, inspect and restore simulation behavior.</p></div>
+          <li>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article>
+              <p class="timeline-date">Early July 2026 · Action and observation</p>
+              <h3>From intent to consequence</h3>
+              <dl class="milestone-details">
+                <div><dt>Outcome</dt><dd>Validated actions, transactional ticks and a separation between committed events and diagnostics.</dd></div>
+                <div><dt>Learning</dt><dd>The game must know what actually happened before it can communicate that result to a player.</dd></div>
+                <div><dt>Open edge</dt><dd>Developer-readable data still needs player-readable animation, sound and interface feedback.</dd></div>
+              </dl>
+            </article>
           </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-06-30">30 Jun–1 Jul</time>
-            <div class="timeline-content"><h3>Simulation boundaries</h3><p>Explicit delta records, ordering, grouping and application contracts separated proposed changes from committed world state.</p></div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-07-13">12–13 Jul</time>
-            <div class="timeline-content"><h3>Action intent and transactional ticks</h3><p>Action validation and an isolated tick boundary created a clearer path from an actor's intent to a committed or safely rejected result.</p></div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-07-13">13 Jul</time>
-            <div class="timeline-content"><h3>Committed observation</h3><p>Committed world events were separated from diagnostics and observer-specific views, preparing trustworthy feedback and development inspection.</p></div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-07-14">14 Jul</time>
-            <div class="timeline-content"><h3>Save and restore foundations</h3><p>Durable local checkpoints, validated restoration and continuation boundaries strengthened the prototype's ability to resume a known world state.</p></div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-07-16">16 Jul</time>
-            <div class="timeline-content"><h3>Playable Garden Lab</h3><p>A connected, tile-based local laboratory brought together movement, autonomous NPC activity, garden interactions and shared action constraints.</p></div>
-          </li>
-          <li class="timeline-item">
-            <time class="timeline-date" datetime="2026-07-18">18 Jul</time>
-            <div class="timeline-content"><h3>Local prototype shell</h3><p>Offline profile entry, profile-bound saves and a local development observation view made repeated playtests easier without adding accounts, cloud services or telemetry.</p></div>
+          <li>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article>
+              <p class="timeline-date">Mid July 2026 · Persistent Garden Lab</p>
+              <h3>A bounded world loop</h3>
+              <dl class="milestone-details">
+                <div><dt>Outcome</dt><dd>A local space joined movement, autonomous activity, garden actions, saving and restoration.</dd></div>
+                <div><dt>Learning</dt><dd>Small connected loops reveal more useful problems than isolated feature demonstrations.</dd></div>
+                <div><dt>Open edge</dt><dd>The tile-based laboratory established contracts, but not the intended camera, body or visual language.</dd></div>
+              </dl>
+            </article>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="section section-alt" aria-labelledby="current-title">
-      <div class="container split">
+    <section class="section section-alt" id="revisions" aria-labelledby="revisions-title" data-reveal>
+      <div class="container split-balanced revision-layout">
         <div>
-          <p class="eyebrow">Current state</p>
-          <h2 id="current-title">Small, connected and verifiable</h2>
-          <p class="lede">The current repository closes a bounded Garden Lab and local playtest shell while the broader living-region prototype remains incomplete.</p>
-          <p>The visible client is a two-dimensional tile-based prototype. It supports local profile sessions, real-time world ticks, player movement, autonomous NPC choices, early garden work, local persistence and development-only observation.</p>
+          <p class="eyebrow">What changed—and why</p>
+          <h2 id="revisions-title">A prototype can succeed and still be replaced.</h2>
+          <p class="lede">Aethercell treats discarded presentation as evidence, not embarrassment. Technical work remains useful when it clarifies the next decision.</p>
         </div>
-        <aside class="callout">
-          <span class="status-pill">Scope boundary</span>
-          <ul class="check-list">
-            <li><strong>Implemented:</strong> bounded local Garden Lab flow and technical foundations described above.</li>
-            <li><strong>Not implemented as a complete game:</strong> the larger region, broad social systems, combat, crises and full resonance integration.</li>
-            <li><strong>Not part of the current prototype:</strong> online accounts, cloud saves, multiplayer, external telemetry or a public download.</li>
-          </ul>
+        <div class="revision-list">
+          <article>
+            <h3>The Garden Lab is a systems laboratory.</h3>
+            <p>Its tile-based view proves connected action, persistence and autonomous activity. It is not the accepted camera, character or visual target for the game.</p>
+          </article>
+          <article>
+            <h3>Observation tools are not a player interface.</h3>
+            <p>Development views help explain decisions and outcomes. Player-facing animation, sound and feedback still need their own deliberate language.</p>
+          </article>
+          <article>
+            <h3>A technical demo is not a miniature finished game.</h3>
+            <p>Temporary interfaces and narrow test spaces exist to answer questions. They should not be mistaken for promised content or final art direction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="method" aria-labelledby="method-title" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <div><p class="eyebrow">Development method</p><h2 id="method-title">Prove, observe, revise, connect.</h2></div>
+          <p class="lede">The project advances through vertical slices that are narrow enough to understand and complete enough to expose interactions between systems.</p>
+        </div>
+        <div class="method-grid">
+          <article><span>01</span><h3>Build a question</h3><p>Choose a player-facing uncertainty, not merely a feature name.</p></article>
+          <article><span>02</span><h3>Connect the path</h3><p>Join input, rules, state, feedback and persistence in the smallest useful slice.</p></article>
+          <article><span>03</span><h3>Test the contracts</h3><p>Use automated checks for deterministic and persistent behavior, then perform human visual and play review.</p></article>
+          <article><span>04</span><h3>Keep the learning</h3><p>Preserve sound foundations, replace weak presentation and document what remains unresolved.</p></article>
+        </div>
+        <aside class="open-problems">
+          <p class="eyebrow">Open problems now</p>
+          <p>Believable character motion, combat readability, enemy behavior, controller feel, dual-ring speed, audiovisual feedback and the cost of growing a simulated world remain active questions. None has a public completion date.</p>
         </aside>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="next-title">
-      <div class="narrow">
-        <div class="callout callout-watermark">
-          <p class="eyebrow">Current next focus</p>
-          <h2 id="next-title">Consolidate, then choose the next visible slice</h2>
-          <p class="lede">The immediate direction is to preserve the verified local prototype and select a focused next step that expands visible play without bypassing the underlying world contracts.</p>
-          <p>No percentage, release window or promised feature sequence is being published. Future updates will distinguish implemented work from goals and experiments.</p>
-          <div class="button-row"><a class="button" href="media.html">View current visual material</a><a class="button secondary" href="https://www.youtube.com/@AethercellGame" target="_blank" rel="noopener noreferrer">YouTube updates <span aria-hidden="true">↗</span></a></div>
+    <section class="section closing-section" aria-labelledby="development-closing-title" data-reveal>
+      <div class="container closing-panel">
+        <img src="assets/brand/aethercell-emblem-watermark.webp" width="640" height="640" loading="lazy" alt="">
+        <div>
+          <p class="eyebrow">Follow the real project</p>
+          <h2 id="development-closing-title">The interesting part is not certainty. It is the next honest result.</h2>
+          <p class="lede">Future updates will keep the same distinction between playable work, active development and long-term intent.</p>
+          <div class="button-row">
+            <a class="button" href="media.html">View the media library</a>
+            <a class="button secondary" href="https://www.youtube.com/@AethercellGame" target="_blank" rel="noopener noreferrer">YouTube updates <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </div>
     </section>
@@ -121,9 +244,13 @@
 
   <footer class="site-footer">
     <div class="container footer-main">
-      <div class="footer-brand"><a class="brand-link" href="index.html"><img src="assets/icons/icon-48x48.png" width="48" height="48" alt=""><span class="brand-name">Æthercell: Equilibrium<small>Early prototype in development</small></span></a><p>An independently developed living-world RPG exploring autonomous cells, ecology, resonance and dynamic equilibrium.</p></div>
+      <div class="footer-brand">
+        <a class="brand-link" href="index.html"><img src="assets/icons/icon-48x48.png" width="48" height="48" alt=""><span class="brand-name">Æthercell: Equilibrium<small>A Living RPG</small></span></a>
+        <p>An independent game about resonance, responsibility and a world that continues beyond the player.</p>
+        <span class="footer-status">Technical prototype in active development</span>
+      </div>
       <div><p class="footer-heading">Explore</p><ul class="footer-links"><li><a href="vision.html">Vision</a></li><li><a href="development.html">Development</a></li><li><a href="media.html">Media</a></li><li><a href="about.html">About</a></li></ul></div>
-      <div><p class="footer-heading">Connect</p><ul class="footer-links"><li><a href="mailto:contact@aethercellgame.com">contact@aethercellgame.com</a></li><li><a href="https://www.youtube.com/@AethercellGame" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a></li><li><a href="https://aethercellgame.itch.io/" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a></li><li><a href="imprint.html">Imprint</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
+      <div><p class="footer-heading">Connect &amp; legal</p><ul class="footer-links"><li><a href="mailto:contact@aethercellgame.com">contact@aethercellgame.com</a></li><li><a href="https://www.youtube.com/@AethercellGame" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a></li><li><a href="imprint.html">Imprint</a></li><li><a href="privacy.html">Privacy</a></li></ul></div>
     </div>
     <div class="container footer-bottom"><span>© <span data-current-year>2026</span> Aethercell: Equilibrium.</span><span>Created by Iteracat · A project by Rech Interactive</span></div>
   </footer>
