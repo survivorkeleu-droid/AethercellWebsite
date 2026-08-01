@@ -20,6 +20,8 @@ The public static website for **Aethercell: Equilibrium**, available at
 - `about.html` — creator, motivation and project identity
 - `imprint.html` — operator and contact information
 - `privacy.html` — privacy information for the static GitHub Pages site
+- `ki-transparenz/index.html` — German AI transparency, human-control and privacy boundaries
+- `ai-transparency.json` — machine-readable transparency state and human gates
 - `404.html` — custom not-found page
 
 ## Local preview

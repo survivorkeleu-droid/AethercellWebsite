@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "transparency_version": "2026-08-01.1",
+  "updated_at": "2026-08-01",
+  "language": "de",
+  "product": "Aethercell: Equilibrium",
+  "development_state": "IN_DEVELOPMENT",
+  "direct_ai_interaction_notice": {
+    "status": "MOUNTED_INFORMATION_SURFACE_NO_DIRECT_AI_DIALOG_ROUTE_CLAIMED",
+    "timing_contract": "BEFORE_OR_AT_FIRST_DIRECT_AI_INTERACTION",
+    "persistent_information_access": true,
+    "accessible_dialog": true
+  },
+  "human_gates": {
+    "canon": "HUMAN_CONTROLLED",
+    "terrain_selection": "CHANGES_REQUIRED",
+    "graphics_acceptance": "PENDING",
+    "publication": "HUMAN_CONTROLLED",
+    "production_acceptance": "UNAUTHORIZED",
+    "final_legal_review": "PENDING"
+  },
+  "excluded_private_data": [
+    "private_memory_content",
+    "internal_thought",
+    "fear_vectors",
+    "raw_shock_payloads",
+    "secret_goals",
+    "dialogue_or_prompt_content",
+    "personal_identifiers"
+  ],
+  "contact_route": "mailto:contact@aethercellgame.com",
+  "legal_claim": "NO_FINAL_COMPLIANCE_CLAIM"
+}

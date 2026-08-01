@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://acq.local/compliance/ai-content-origin.schema.json",
+  "type": "object",
+  "required": ["metadata_version", "origin", "system_id", "contract_version", "model_or_engine_reference", "seed_or_event_reference", "content_sha256", "generated_at", "human_review_state", "marking_profile"],
+  "properties": {
+    "metadata_version": {"const": "1.0"},
+    "origin": {"enum": ["AI_GENERATED_OR_MANIPULATED_DEVELOPMENT_CONTENT", "AI_ASSISTED_CONTENT", "NOT_AI_GENERATED"]},
+    "system_id": {"type": "string", "minLength": 1},
+    "contract_version": {"type": "string", "minLength": 1},
+    "model_or_engine_reference": {"type": "string"},
+    "seed_or_event_reference": {"type": "string", "minLength": 1},
+    "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "generated_at": {"type": "string", "format": "date"},
+    "human_review_state": {"enum": ["PENDING", "REVIEWED", "REJECTED", "CHANGES_REQUIRED"]},
+    "marking_profile": {"const": "ACQ_INTERNAL_PROVISIONAL_NOT_CERTIFIED_STANDARD"}
+  },
+  "additionalProperties": false
+}

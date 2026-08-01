@@ -1,0 +1,43 @@
+.acq-ai-badge {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.95rem;
+  border: 2px solid var(--gold, #d7bc75);
+  border-radius: 999px;
+  color: var(--ink-950, #050a09);
+  background: var(--gold-soft, #eee0b6);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 0.75rem 2.5rem rgba(0, 0, 0, 0.35);
+}
+
+.acq-ai-dialog {
+  width: min(42rem, calc(100% - 2rem));
+  padding: 0;
+  border: 2px solid var(--gold, #d7bc75);
+  border-radius: 0.8rem;
+  color: var(--mist-100, #e6e6d9);
+  background: var(--ink-850, #0c1714);
+}
+
+.acq-ai-dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+.acq-ai-dialog__body { padding: clamp(1.25rem, 4vw, 2rem); }
+.acq-ai-dialog__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.acq-ai-dialog button,
+.acq-ai-dialog a { min-height: 2.75rem; padding: 0.65rem 0.9rem; font: inherit; }
+.acq-ai-dialog button { cursor: pointer; }
+
+.transparency-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.transparency-status-grid > div { padding: 1rem; border: 1px solid var(--border); background: var(--ink-850); }
+.transparency-status-grid dt { color: var(--gold-soft); font-weight: 800; }
+.transparency-status-grid dd { margin: 0.25rem 0 0; }
+.transparency-legal-note { padding: 1rem; border-left: 0.35rem solid var(--gold); background: var(--ink-850); }

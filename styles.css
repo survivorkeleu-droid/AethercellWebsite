@@ -2861,6 +2861,48 @@ a:hover {
   color: #41625e;
 }
 
+.transparency-hero {
+  background:
+    radial-gradient(circle at 75% 15%, rgba(87, 176, 165, 0.24), transparent 24rem),
+    linear-gradient(120deg, #173b55, #234c61 60%, #2b3e69);
+}
+
+.transparency-status {
+  display: inline-block;
+  max-width: 52rem;
+  margin-top: 1.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(234, 207, 131, 0.55);
+  border-radius: 0.6rem;
+  color: #fff1bf;
+  background: rgba(9, 32, 47, 0.42);
+}
+
+.transparency-content > h2:first-child {
+  margin-top: 0;
+}
+
+.transparency-ledger {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.transparency-ledger > div {
+  padding: 1rem 1.1rem;
+  border-left: 0.25rem solid var(--water);
+  border-radius: 0 0.6rem 0.6rem 0;
+  background: rgba(226, 243, 238, 0.6);
+}
+
+.transparency-ledger dt {
+  color: #1e5555;
+  font-weight: 800;
+}
+
+.transparency-ledger dd {
+  margin: 0.3rem 0 0;
+}
+
 .site-footer {
   border-top: 0.35rem solid transparent;
   border-image: linear-gradient(90deg, var(--red), var(--orange), var(--yellow), var(--green), var(--turquoise), var(--blue), var(--indigo)) 1;

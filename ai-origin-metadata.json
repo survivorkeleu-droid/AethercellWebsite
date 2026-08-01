@@ -1,0 +1,12 @@
+{
+  "metadata_version": "1.0",
+  "origin": "AI_ASSISTED_CONTENT",
+  "system_id": "nova-orchestrator-codex-loop",
+  "contract_version": "1.0",
+  "model_or_engine_reference": "OPENAI_CODEX_SESSION_EXACT_MODEL_NOT_RECORDED",
+  "seed_or_event_reference": "acq-phase11-rolling-campaigns-website-organic-terrain-release-round-008",
+  "content_sha256": "ae64b6f010fb2a5872918cf77c5c4b299f9970275d957d2be1bed78d0da4510b",
+  "generated_at": "2026-08-01",
+  "human_review_state": "PENDING",
+  "marking_profile": "ACQ_INTERNAL_PROVISIONAL_NOT_CERTIFIED_STANDARD"
+}

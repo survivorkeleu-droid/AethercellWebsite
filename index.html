@@ -2,16 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#153b57">
-  <meta name="description" content="Aethercell: Equilibrium is a third-person Living RPG about resonance, autonomous inhabitants and living with the consequences of your choices.">
+  <meta name="description" content="Aethercell: Equilibrium is a Living RPG in development: persistent world state, separated system domains, deterministic evidence and human-controlled release gates.">
   <title>Aethercell: Equilibrium — A World That Does Not Wait</title>
   <link rel="canonical" href="https://aethercellgame.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Aethercell: Equilibrium">
   <meta property="og:title" content="Aethercell: Equilibrium — A World That Does Not Wait">
-  <meta property="og:description" content="A third-person Living RPG about resonance, autonomous inhabitants and consequences that remain part of the world.">
+  <meta property="og:description" content="A Living RPG in development with persistent world state, classical top-down readability and modern system depth.">
   <meta property="og:url" content="https://aethercellgame.com/">
   <meta property="og:image" content="https://aethercellgame.com/assets/images/aethercell-color-world-1672.jpg">
   <meta property="og:image:width" content="1672">
@@ -19,14 +20,16 @@
   <meta property="og:image:alt" content="A traveler overlooking Aethercell's colorful fantasy world of gardens, settlements, rivers, ruins and luminous resonance points">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aethercell: Equilibrium — A World That Does Not Wait">
-  <meta name="twitter:description" content="An independent third-person Living RPG in active development.">
+  <meta name="twitter:description" content="An independent Living RPG in active development, built around persistent state and reproducible systems.">
   <meta name="twitter:image" content="https://aethercellgame.com/assets/images/aethercell-color-world-1672.jpg">
   <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css?v=20260725b">
+  <link rel="stylesheet" href="assets/ai-transparency.css?v=20260801">
   <script src="script.js?v=20260725b" defer></script>
+  <script src="assets/ai-disclosure.js?v=20260801" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -44,6 +47,7 @@
           <li><a href="development.html">Development</a></li>
           <li><a href="media.html">Media</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="ki-transparenz/">KI-Transparenz</a></li>
         </ul>
       </nav>
     </div>
@@ -97,6 +101,23 @@
           <p class="lede">Aethercell: Equilibrium is a third-person Living RPG set in a growing fantasy world. You enter it not as a predestined savior, but as one living being among places, resources and inhabitants with their own continuity.</p>
           <p>Players and autonomous Nova Cells are intended to live under compatible world rules: they need resources, move through space, learn from experience, form relationships and leave traces behind.</p>
           <p>Your direction is shaped through travel, practice, encounters and responsibility. The world offers possibilities without assigning a single correct identity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="acq-system-title" data-reveal>
+      <div class="container split split-balanced">
+        <div>
+          <span class="status-label status-development">In development</span>
+          <p class="eyebrow">A persistent living-world architecture</p>
+          <h2 id="acq-system-title">Readable like a classic RPG, deep like a living system.</h2>
+        </div>
+        <div class="prose-stack">
+          <p class="lede">ACQ is being built around world state that persists: inhabitants, events and consequences should remain traceable beyond a single scene.</p>
+          <p>Behaviour, memory, runtime, graphics and analytics are separated into explicit domains. Versions, seeds, event references and hashes make Development results deterministic and reviewable, while public projections remain separate from private memory and internal state.</p>
+          <p>The visual direction combines classical top-down RPG readability with modern system depth. Canon, graphics, publication and Production remain explicit human decisions.</p>
+          <p><strong>Development boundary:</strong> these are architecture goals and verified Development capabilities. They are not automatically public features, canonical content or Production-ready functionality.</p>
+          <a class="text-link" href="ki-transparenz/">Read the KI transparency and system boundaries <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -351,6 +372,7 @@
         <ul class="footer-links">
           <li><a href="mailto:contact@aethercellgame.com">contact@aethercellgame.com</a></li>
           <li><a href="https://www.youtube.com/@AethercellGame" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a></li>
+          <li><a href="ki-transparenz/">KI-Transparenz</a></li>
           <li><a href="imprint.html">Imprint</a></li>
           <li><a href="privacy.html">Privacy</a></li>
         </ul>

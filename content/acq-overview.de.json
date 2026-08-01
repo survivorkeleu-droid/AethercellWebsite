@@ -1,0 +1,12 @@
+{
+  "content_version": "2026-08-01.1",
+  "title": "Aethercell: Equilibrium",
+  "subtitle": "Ein Living-RPG-System für eine fortbestehende, nachvollziehbare Welt",
+  "summary": "Aethercell: Equilibrium (ACQ) entwickelt eine persistente lebende Welt, in der Zustände und Folgen über einzelne Szenen hinaus erhalten und technisch nachvollziehbar bleiben sollen.",
+  "domains": ["Verhalten", "Erinnerung", "Runtime", "Grafik", "Analytics"],
+  "deterministic_evidence": ["Versionen", "Seeds", "Ereignisreferenzen", "Hashes"],
+  "public_private_boundary": "Öffentliche Darstellungen erhalten nur freigegebene Zustände und Provenienz; private Erinnerung, interne Gedanken, FearVectors, rohe Shock-Payloads und geheime Ziele bleiben ausgeschlossen.",
+  "human_control": ["Kanon", "Grafikfreigabe", "Veröffentlichung", "Production"],
+  "visual_direction": "Klassische Top-down-RPG-Lesbarkeit mit moderner Systemtiefe.",
+  "claims_boundary": "ACQ befindet sich in Entwicklung. Architekturziele und Development-Funktionen sind nicht automatisch öffentlich verfügbar oder für Production freigegeben."
+}
