@@ -34,4 +34,14 @@
 @keyframes link-edge-demo{0%{opacity:.30}60%,100%{opacity:1}}
 @media print{.mechanic-diagram{display:none}}
 
+.rv-real{display:grid;gap:1rem;margin:1.35rem 0 2.4rem}.rv-real>h3,.rv-real>p{margin:0}.rv-slot{border:1px solid #736146;border-radius:.9rem;padding:clamp(.65rem,2vw,1.3rem)}.rv-slot>h4{margin:0;color:#ffe0a2}.rv-slot details{padding:.35rem 0}.rv-frames{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0 0}.rv-frames figure{margin:0}.rv-frames a{display:block}.rv-frames img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#130f1d;border-radius:.45rem}.rv-frames figcaption{margin-top:.4em;font-size:.86rem}.rv-slot summary{cursor:pointer}.rv-pending{padding:.6em 0;opacity:.85}@media(max-width:680px){.rv-frames{grid-template-columns:1fr}}
 
+:root{--wiki-gilt:#d7ad6e;--wiki-slate:#18152a}
+.hero{isolation:isolate;position:relative;display:grid;grid-template-columns:1fr;min-height:clamp(17rem,45vw,27rem);padding:clamp(1.3rem,4vw,3rem);margin:.65rem 0 1.15rem;overflow:hidden;border:1px solid #6b563e;border-radius:1.05rem;background-color:#100e1e;background-image:linear-gradient(90deg,rgba(13,11,25,.97) 0%,rgba(13,11,25,.90) 33%,rgba(13,11,25,.42) 75%,rgba(13,11,25,.30)),url('./guide/wiki-room.webp');background-size:cover;background-position:center 55%;box-shadow:0 12px 42px #08071080}
+.hero-copy{max-width:39rem;min-width:0}
+.hero .tagline,.hero .lead{color:#f5ecff}
+.chapter{border-top-color:#6b563e}
+#en-world .chapter-head,#de-world .chapter-head{padding:.75rem 1rem;border:1px solid #6b563e;border-radius:.65rem;background-color:#182434;background-image:linear-gradient(90deg,rgba(17,17,29,.97),rgba(17,17,29,.78) 58%,rgba(17,17,29,.4)),url('./guide/wiki-meadows.webp');background-size:cover;background-position:center 57%;width:100%}
+.rv-slot{background:#161326;border-color:#554433}
+.rv-frames a:focus-visible{outline:2px solid #efcc86;outline-offset:3px}
+@media(max-width:680px){.hero{background-image:linear-gradient(90deg,rgba(13,11,25,.94),rgba(13,11,25,.70)),url('./guide/wiki-room.webp');background-position:66% center;min-height:0;padding:1.12rem}.hero .lead{max-width:32rem}}
