@@ -1,0 +1,2 @@
+# ACQS full card gallery
+Run python tools/synthesis/export_cards312.py <extracted-game>/play <staging>/synthesis/wiki/cards with the UC-312 Rare-12 build. Review the overlay before merging. Existing starter and seal pages stay in place. The staged archive ACQS-391-Website-312.zip contains 1136 card IDs on 15 colour routes plus the landing page and 735 WebP files. External stylesheet only. The export copies game masks and both ability steps. It needs no script or external server. No publication performed.
