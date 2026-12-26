@@ -1,0 +1,25 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gegnersuche · PvP 563 · ACQ Synthesis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e3eeee;background:radial-gradient(ellipse at top,#19363d,#0c131d 65%);font:1rem/1.6 system-ui}main{max-width:49rem;margin:auto;padding:1.2rem}a,th,small{color:#f3d599}header{display:flex;align-items:center;gap:1em;margin-top:1.8rem}h1,h2{font-family:Georgia,serif;line-height:1.15;color:ivory}h1{font-size:clamp(2rem,6vw,3rem);margin:.1em 0}h2{margin-top:1.6em}section{border:1px solid #40646a;border-radius:1rem;padding:1em;background:#14252f}small{text-transform:uppercase;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #45606a;padding:.45em .2em}td:first-child,th:first-child{text-align:left}strong{color:#88eed3}meter{width:100%;display:block;height:1.5rem;accent-color:#7cdecb}nav{display:flex;gap:.8em;flex-wrap:wrap}p:last-child{margin-bottom:0}
+</style>
+<main><nav><a href="./#de-home">Wiki</a><a href="aether-51b.html">Ätherregeln</a><a href="pvp-562.html">Vorherige Messung</a></nav>
+<header><img src="art/topic-fight.svg" alt="" width="68" height="68"><div><small>PvP 563 · Kontowertung</small><h1>Gegnersuche</h1></div></header>
+<p>Die Suche startet nach 0,1 Sekunden. Sie berücksichtigt deine Elo, deine tatsächlichen Kartenlevel und die Stärke des Decks. Menschen haben bei der Auswahl Vorrang vor Computergegnern. Der lokale Kontoserver vermittelt ausschließlich Spielerkonten.</p>
+<h2>Wenn nur wenige Gegner passen</h2>
+<p>Manche Decks haben nur wenige passende Gegner. Die Suche prüft zuerst, wer bei einer einfachen Zuordnung übrig bliebe. Für solche Decks vergleicht sie mehr Alternativen und kann vor Spielbeginn bis zu drei Paarungen gleichzeitig neu ordnen. Pro geprüftem Deckvergleich simuliert sie 18 Duelle mit wechselndem Startspieler und unterschiedlichen Spielweisen.</p>
+<p><strong>Erweiterte Suche</strong> erlaubt größere Unterschiede bei Elo, Level und Deckstärke. Beide Seiten müssen zustimmen. Bei den aktuellen Testgruppen nutzten 167 von 1.024 Paaren diese Möglichkeit. Wer engere Grenzen möchte, lässt das Häkchen aus.</p>
+<section><small>Die 214 früher wartenden Profile</small><h2 style="margin-top:.4em">Einseitige Serien</h2>
+<label>Frühere Suche · 44 von 210 (21,0 %)<meter min="0" max="210" value="44">21 %</meter></label>
+<label>Neue Suche · 21 von 194 (10,8 %)<meter min="0" max="194" value="21">10,8 %</meter></label>
+<p>Vergleich mit unveränderten alten Kampfregeln. Eine Serie zählt als einseitig, wenn ein Deck mindestens 14 von 16 Punkten erzielt. Treffen zwei früher wartende Profile aufeinander, zählt ihre Serie nur einmal.</p></section>
+<h2>Ergebnisse mit Ätherregel 51B</h2>
+<table><tr><th>Einseitige Serien</th><th>Alte Paare</th><th>Neue Paare</th></tr>
+<tr><td>Früher Wartende</td><td>58/210</td><td>26/194</td></tr><tr><td>Alle 1.024 Paare</td><td>263</td><td>199</td></tr><tr><td>Alle mit neuer Mischfolge</td><td>295</td><td>210</td></tr></table>
+<p>Die acht Warteschlangen mit jeweils 256 simulierten Profilen verwenden die ursprünglichen Eingangswerte. Alle erlaubten die erweiterte Suche. Bei gleichzeitig ausgelösten Fähigkeiten prüft die Engine auch, dass eine verschobene Karte nur einmal im Spiel bleibt.</p>
+<h2>Wie lange dauert die Suche?</h2>
+<p>Im lokalen Test mit zwei Konten waren beide Spielfelder nach 0,27 Sekunden sichtbar. Bei großer Auslastung läuft der Deckvergleich im Hintergrund. Du kannst die Suche weiterhin abbrechen.</p>
+<table><tr><th>256 Profile · 3.073 Anfragen</th><th>Bisher</th><th>Neu</th></tr>
+<tr><td>Bis alle Paare feststanden</td><td>34,19 s</td><td>13,21 s</td></tr>
+<tr><td>95 % der Anfragen innerhalb von</td><td>447 ms</td><td>308 ms</td></tr></table>
+<p>Lokale Messungen mit vorbereiteten Warteschlangen und synthetischen Konten. In einem separaten Test konnten zwei weitere Testkonten nach zwei Abmeldungen während der Berechnung in 180 ms über die Serverschnittstelle ein Duell beginnen. Der Lasttest beginnt nach der Deckprüfung. Er misst die Serverantworten und die Zuordnung. Die Wartezeit auf einen anderen Menschen kommt im Spiel hinzu. Es gibt noch keinen öffentlichen Spielserver.</p></main></html>
