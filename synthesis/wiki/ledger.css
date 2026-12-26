@@ -1,0 +1,40 @@
+.routes,.trail,.archive-note,.lesson,.bars,.fold,.banner{box-sizing:border-box;overflow-wrap:anywhere}
+.routes{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0;align-items:center}
+.routes a,.trail a{color:#ffdc99;text-decoration:none}
+.routes a{background:#211e33;border:1px solid #6f5c48;border-radius:2rem;padding:.48rem .88rem;font:600 .94rem/1.45 system-ui}
+.routes a:is(:hover,:focus-visible),.trail a:hover{color:white;background:#344456;text-decoration:underline}
+.trail{font:600 .92rem/1.6 system-ui;color:#83d9cd;margin:1rem 0 .6rem}
+.guide .wiki-hub-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.guide .wiki-hub-card{display:block;position:relative;overflow:hidden;padding:0 1rem 1rem;background:#1a1729;border:1px solid #6c5543;border-radius:1rem}
+.guide .wiki-hub-card:before{content:"";display:block;margin:0 -1rem .85rem;height:clamp(6rem,10vw,9rem);background:linear-gradient(transparent 65%,#1a1729),var(--scene) center 32%/cover}
+.wiki-hub-card:nth-child(1){--scene:url(motif8.webp)}
+.wiki-hub-card:nth-child(2){--scene:url(guide/planning-1.webp)}
+.wiki-hub-card:nth-child(3){--scene:url(motif2.webp)}
+.wiki-hub-card:nth-child(4){--scene:url(motif0.webp)}
+.wiki-hub-card:nth-child(5){--scene:url(guide/wiki-room.webp)}
+.wiki-hub-card:nth-child(6){--scene:url(guide/journey-2.webp)}
+.wiki-hub-card:nth-child(7){--scene:url(motif5.webp)}
+.guide .wiki-hub-card .wiki-topic-icon{float:right;width:2.55rem;height:2.55rem;margin:0 0 .3em .4em}
+.wiki-hub-card:focus-within,.wiki-hub-card:hover{outline:2px solid #eabb74}
+.wiki-hub-card h3 a:after{content:"";position:absolute;inset:0}
+.wiki-hub-card a:not(h3 a){position:relative;z-index:1}
+.banner{background:linear-gradient(90deg,#121021f7,#151326ce 54%,#15132655),url(motif0.webp) center 30%/cover;border-radius:1rem;border:1px solid #957650;padding:clamp(1rem,5vw,3rem);color:#fff1cf;font:600 clamp(1.55rem,4vw,2.7rem)/1.16 Georgia,serif;text-shadow:0 2px 6px #000}
+.banner.duel{background-image:linear-gradient(90deg,#121021f7,#151326ce 54%,#15132655),url(motif2.webp)}
+.lesson,.bars,.fold,.archive-note{display:block;border:1px solid #685746;border-radius:.9rem;padding:1rem;margin:1rem 0;background:#1a1b30;color:#f5eee4}
+.lesson{display:grid;grid-template-columns:2fr 3fr;gap:1.2rem;align-items:center}
+.lane{width:min(100%,14rem);margin:.7rem auto;text-align:center;display:grid;gap:4px}
+.lane>div{background:#382636;color:#ffcdc1;border:1px solid #ba796e;border-radius:.5rem;padding:.4rem}
+.lane>div:nth-child(3){background:#503a20;color:#ffe4a3;border-color:#ffc972;font-weight:bold}
+.lane>div:nth-child(n+4){background:#163039;color:#b9ffef;border-color:#5ca49d}
+.hand{display:flex;gap:1rem;align-items:center;font-weight:bold}
+.hand i{font:1.7rem/1.5 system-ui;color:#82e1cb}
+.bars progress{width:53%;accent-color:#e7ad6c}
+.bars div+div progress{accent-color:#72d6cc}
+.fold summary{cursor:pointer;color:#ffdc99}
+.fold>div{max-height:65vh;overflow:auto}
+.fold tr:first-child{position:sticky;top:0;background:#27253b}
+body:has(.banner) p{max-width:72ch}
+@media(max-width:540px){.lesson{grid-template-columns:1fr;gap:.5rem}.routes a{font-size:.86rem;padding:.5rem .65rem}.bars progress{width:40%}}
+#field-guide section img:not([class]){max-width:100%;height:auto}
+#field-guide .language-bar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+#field-guide .language-bar>*{min-width:0;max-width:100%;white-space:normal}
