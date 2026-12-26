@@ -6,3 +6,5 @@ html{color-scheme:dark;scroll-behavior:smooth}*{box-sizing:border-box}body{margi
 .atlas-topic:hover strong,.atlas-topic:focus-visible strong{text-decoration:underline}
 .atlas-topic small{display:block;color:#ede0ec;line-height:1.27;margin-top:.18rem}
 .atlas-topic-icon{width:3.125rem;height:3.125rem;display:block}
+
+header{background:linear-gradient(95deg,#100e1afa 15%,#100e1ac9 65%,#100e1a66),url(../motif5.webp) center 36%/cover;text-shadow:0 1px 5px #000} .panel,.atlas-topic{border-inline-start:3px solid #65bdb2} .panel:target,.atlas-topic:hover{outline:2px solid #efc480} .topnav a{display:inline-block;padding:.38em .6em;border-radius:.45em;background:#28213a} .part h2{color:#ffdc9d} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
