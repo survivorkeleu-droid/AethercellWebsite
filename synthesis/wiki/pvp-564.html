@@ -2,9 +2,11 @@
 <title>Gegnersuche · PvP 564 · ACQ Synthesis</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#e3eeee;background:radial-gradient(ellipse at top,#19363d,#0c131d 65%);font:1rem/1.6 system-ui}main{max-width:49rem;margin:auto;padding:1.2rem}a,th,small{color:#f3d599}header{display:flex;align-items:center;gap:1em;margin-top:1.8rem}h1,h2{font-family:Georgia,serif;line-height:1.15;color:ivory}h1{font-size:clamp(2rem,6vw,3rem);margin:.1em 0}h2{margin-top:1.6em}section{border:1px solid #40646a;border-radius:1rem;padding:1em;background:#14252f}small{text-transform:uppercase;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #45606a;padding:.45em .2em}td:first-child,th:first-child{text-align:left}strong{color:#88eed3}meter{width:100%;display:block;height:1.5rem;accent-color:#7cdecb}nav{display:flex;gap:.8em;flex-wrap:wrap}p:last-child{margin-bottom:0}
+.plate{display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);align-items:center;gap:1.4rem;margin:1.6rem 0}.plate img{width:100%;height:auto;border-radius:4%;box-shadow:0 10px 24px #0007}.plate h2{margin:0}.plate p{margin:.5em 0}nav{display:flex;flex-wrap:wrap;gap:.7em}
+@media(max-width:550px){.plate{grid-template-columns:1fr}.plate img{max-width:14rem;margin:auto}header{flex-wrap:wrap}}
 </style>
 <main><nav><a href="./#de-home">Wiki</a><a href="aether-51b.html">Ätherregeln</a><a href="pvp-563.html">Vorherige Messung</a></nav>
-<header><img src="art/topic-fight.svg" alt="" width="68" height="68"><div><small>PvP 564 · Ätherregel 51B</small><h1>Warten auf ein Duell</h1></div></header>
+<header><img src="art/topic-fight.svg" alt="" width="68" height="68"><div><small>PvP 564 · Ätherregel 51B</small><h1>Warten auf ein Duell</h1></div></header><nav><a href="#maske">Karte lesen</a><a href="#duelle">Duellvergleich</a></nav>
 <p>Die Standardsuche lässt mit jeder vollen halben Minute <strong>50 True Elo mehr Abstand</strong> zu. Die kürzere Wartezeit zählt. Wartest du schon eine Minute und dein Gegenüber erst zehn Sekunden, gelten für euch noch die Startgrenzen. Deine persönliche Wertung bleibt unverändert.</p>
 <section><small>Zulässiger Abstand in True Elo</small><table><tr><th>Beide warten</th><th>Standard</th><th>Erweitert</th></tr>
 <tr><td>Start</td><td>160</td><td>300</td></tr><tr><td>30 Sekunden</td><td>210</td><td>350</td></tr><tr><td>60 Sekunden</td><td>260</td><td>400</td></tr><tr><td>90 Sekunden</td><td>310</td><td>450</td></tr></table>
@@ -24,4 +26,17 @@
 <p>Ohne Erweiterung blieben zunächst 26 Profile frei. Ohne neue Anmeldungen kamen nach 60, 240 und 300 Sekunden jeweils zwei zusammen. Für 20 fehlte weiterhin ein zulässiges Gegenüber.</p>
 <section><small>Lokaler Lasttest · 256 Profile · 3.073 Anfragen je Lauf</small>
 <table><tr><th>Median aus drei Läufen</th><th>563</th><th>564</th></tr><tr><td>Erstes Paar</td><td>10,37 s</td><td><strong>0,44 s</strong></td></tr><tr><td>Alle 127 Paare</td><td>10,37 s</td><td>11,43 s</td></tr></table>
-<p>Die ersten Spieler konnten deutlich früher starten. Die vollständige Zuordnung dauerte länger. Gemessen wurde lokal mit vorbereiteten Testkonten nach der Deckprüfung. Ein öffentlicher Spielserver ist noch nicht aktiv.</p></section></main></html>
+<p>Die ersten Spieler konnten deutlich früher starten. Die vollständige Zuordnung dauerte länger. Gemessen wurde lokal mit vorbereiteten Testkonten nach der Deckprüfung. Ein öffentlicher Spielserver ist noch nicht aktiv.</p></section>
+<figure class="plate" id="maske">
+<img width="318" height="458" src="sonnenspur-51b.png" alt="Sonnenspur auf Stufe 219 von 219, Blau und Indigo, Angriff 15, Stabilität 2 und 378 Lebenspunkte">
+<figcaption><small>Aus dem Spiel · PvP 564</small><h2>So liest du deine Karte</h2>
+<p>Tippe auf die Karte oder markiere sie mit der Tabulatortaste und drücke die Eingabetaste. In der Großansicht siehst du oben die Farbreihenfolge und bei ausspielbaren Karten die Kosten. Die Schriftfarbe zeigt den Stufenbereich. Sonnenspur hat hier mit 219 von 219 ihr persönliches Maximum erreicht.</p>
+<p>Unten stehen Angriff, bei Charakteren die Stabilität und rechts die Lebenspunkte. Bei Feldkarten zeigt der mittlere Wert das Tempo. Im <a href="aether-51b.html#de">Ätherstapel</a> zählen die Kosten der Innenkarten.</p>
+<p>Für 1.997 der 3.725 regulären Karten gibt es eine zugeordnete Illustration. Die übrigen 1.728 tragen vorläufige Vektormotive mit der Kennzeichnung „Studie“.</p></figcaption></figure>
+<section id="duelle"><small>Maximalstufe · 51B</small><h2>Wie lang dauern Duelle?</h2>
+<p>Alle 64 Farbidentitäten trafen auch auf sich selbst. Daraus entstanden 2.080 Paarungen. Die Simulation wechselte die Startseite. In jeder der beiden folgenden Gruppen wurden 74.880 Duelle gespielt.</p>
+<table><tr><th>Zielwahl</th><th>Ø Runden</th><th>Ab Runde 10</th></tr>
+<tr><td>Gezielt</td><td>8,02</td><td>14,4 %</td></tr><tr><td>Automatisch</td><td>13,08</td><td>86,5 %</td></tr></table>
+<p>„Gezielt“ bezeichnet eine simulierte Zielentscheidung. Menschen nahmen an diesem Test nicht teil. Defensiv zusammengestellte Decks kamen in einer eigenen Testreihe mit gezielter Zielwahl auf durchschnittlich 24,35 Runden.</p>
+<p>Im Einzelvergleich bekam jedes Motiv einen Platz in einem legalen Deck. Ein Kontrolllauf tauschte es gegen eine andere passende Karte desselben Typs aus. Alle 3.725 Karten wurden aktiviert. Für 344 Karten blieb auch im Nachtest offen, wie häufig ihre Zusatzbedingungen praktisch greifen.</p></section>
+</main></html>
