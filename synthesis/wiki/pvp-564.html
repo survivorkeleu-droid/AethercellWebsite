@@ -1,0 +1,27 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gegnersuche · PvP 564 · ACQ Synthesis</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e3eeee;background:radial-gradient(ellipse at top,#19363d,#0c131d 65%);font:1rem/1.6 system-ui}main{max-width:49rem;margin:auto;padding:1.2rem}a,th,small{color:#f3d599}header{display:flex;align-items:center;gap:1em;margin-top:1.8rem}h1,h2{font-family:Georgia,serif;line-height:1.15;color:ivory}h1{font-size:clamp(2rem,6vw,3rem);margin:.1em 0}h2{margin-top:1.6em}section{border:1px solid #40646a;border-radius:1rem;padding:1em;background:#14252f}small{text-transform:uppercase;letter-spacing:.08em}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #45606a;padding:.45em .2em}td:first-child,th:first-child{text-align:left}strong{color:#88eed3}meter{width:100%;display:block;height:1.5rem;accent-color:#7cdecb}nav{display:flex;gap:.8em;flex-wrap:wrap}p:last-child{margin-bottom:0}
+</style>
+<main><nav><a href="./#de-home">Wiki</a><a href="aether-51b.html">Ätherregeln</a><a href="pvp-563.html">Vorherige Messung</a></nav>
+<header><img src="art/topic-fight.svg" alt="" width="68" height="68"><div><small>PvP 564 · Ätherregel 51B</small><h1>Warten auf ein Duell</h1></div></header>
+<p>Die Standardsuche lässt mit jeder vollen halben Minute <strong>50 True Elo mehr Abstand</strong> zu. Die kürzere Wartezeit zählt. Wartest du schon eine Minute und dein Gegenüber erst zehn Sekunden, gelten für euch noch die Startgrenzen. Deine persönliche Wertung bleibt unverändert.</p>
+<section><small>Zulässiger Abstand in True Elo</small><table><tr><th>Beide warten</th><th>Standard</th><th>Erweitert</th></tr>
+<tr><td>Start</td><td>160</td><td>300</td></tr><tr><td>30 Sekunden</td><td>210</td><td>350</td></tr><tr><td>60 Sekunden</td><td>260</td><td>400</td></tr><tr><td>90 Sekunden</td><td>310</td><td>450</td></tr></table>
+<p>Die Werte sind Obergrenzen. Der gemeinsame Vergleich von Elo und Deckstärke beginnt bei 120 bzw. 230 und wächst ebenfalls um 50. Bei gleich starken Decks ist dieser Wert entscheidend.</p></section>
+<h2>Welche Grenzen bleiben fest?</h2>
+<p>Die Standardsuche erlaubt höchstens 65 Punkte Unterschied bei der Deckstärke und 8 beim Levelwert. Nur wenn beide die erweiterte Suche erlauben, gelten 115 und 14. Warten allein aktiviert diese Option nie.</p>
+<p>Der Server merkt sich, wann erstmals eine weitere Paarung möglich wird. Ein neuer Spieler oder eine Abmeldung kann die Suche früher verändern. Feste Paare können starten, während andere Decks noch verglichen werden.</p>
+<h2>Wie ausgewogen sind die Paarungen?</h2>
+<p>Die Simulation vergleicht dieselben acht Gruppen zu 256 Profilen beim Start der Suche. Eine Serie gilt als einseitig, wenn ein Deck mindestens 14 von 16 Punkten erreicht. Die Teilgruppe umfasst die früher schwer vermittelbaren Profile.</p>
+<table><tr><th>Einseitige Serien</th><th>563</th><th>564</th></tr>
+<tr><td>Standard · Teilgruppe</td><td>45/192</td><td>40/192</td></tr>
+<tr><td>Standard · gesamt</td><td>235/1.011</td><td>207/1.011</td></tr>
+<tr><td>Beide erlauben Erweiterung · Teilgruppe</td><td>26/194</td><td>22/194</td></tr>
+<tr><td>Beide erlauben Erweiterung · gesamt</td><td>199/1.024</td><td>193/1.024</td></tr></table>
+<p>Bei einer anderen Kartenreihenfolge blieb die Teilgruppe im Standard bei 42 einseitigen Serien. Insgesamt stieg die Zahl von 220 auf 222. Mit erlaubter Erweiterung sank sie in der Teilgruppe von 26 auf 21 und insgesamt von 210 auf 202.</p>
+<h2>Wie lange dauert die Suche?</h2>
+<p>Ohne Erweiterung blieben zunächst 26 Profile frei. Ohne neue Anmeldungen kamen nach 60, 240 und 300 Sekunden jeweils zwei zusammen. Für 20 fehlte weiterhin ein zulässiges Gegenüber.</p>
+<section><small>Lokaler Lasttest · 256 Profile · 3.073 Anfragen je Lauf</small>
+<table><tr><th>Median aus drei Läufen</th><th>563</th><th>564</th></tr><tr><td>Erstes Paar</td><td>10,37 s</td><td><strong>0,44 s</strong></td></tr><tr><td>Alle 127 Paare</td><td>10,37 s</td><td>11,43 s</td></tr></table>
+<p>Die ersten Spieler konnten deutlich früher starten. Die vollständige Zuordnung dauerte länger. Gemessen wurde lokal mit vorbereiteten Testkonten nach der Deckprüfung. Ein öffentlicher Spielserver ist noch nicht aktiv.</p></section></main></html>
