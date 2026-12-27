@@ -1,7 +1,7 @@
 (()=>{
  const el=id=>document.getElementById(id),grid=document.querySelector('section'),names=['Rot','Orange','Gelb','Grün','Türkis','Blau','Indigo'],type={character:'Charakter',spell:'Zauber',follower:'Verbündeter'},band=['Grau','Weiß','Grün','Blau','Lila','Orange','Türkis','Gold']
  const colors=c=>c[4].map(i=>names[i]).join(' → ')||'Neutral'
- const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[9]?'Tandem':''].join(' ').toLowerCase())
+ const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[9]?'Passiv':''].join(' ').toLowerCase())
  let start=0,rows=[]
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
  function show(){
@@ -12,8 +12,8 @@
    const a=add(grid,'article','')
    add(a,'small',c[0]+' · '+c[2]+' · '+type[c[3]])
    add(a,'h2',c[1]);add(a,'div',colors(c)+' · Schrift '+band[c[5]])
-   const ol=add(a,'ol','');add(ol,'li',c[7]);add(ol,'li',c[8])
-   const label=(c[9]?'Tandem · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
+   add(a,'p','Aktiv · '+c[7]);if(c[8])add(a,'p','Passiv · '+c[8])
+   const label=(c[9]?'Passiv · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
    if([100293,100295,100296,100297,200545,200549,200552,200555,300741,300744,300747,300773].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc577-588.html#card-'+c[0]
    else if([100289,100290,100291,100292,200533,200536,200539,200542,300727,300730,300733,300738].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc565-576.html#card-'+c[0]
    else if(c[0]>=410181&&c[0]<=410252)add(a,'a',label+' ansehen').href=(37+Math.floor((c[0]-410181)/24))+'.html#c'+c[0]
