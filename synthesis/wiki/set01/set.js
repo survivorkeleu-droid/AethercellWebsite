@@ -14,7 +14,8 @@
    add(a,'h2',c[1]);add(a,'div',colors(c)+' · Schrift '+band[c[5]])
    const ol=add(a,'ol','');add(ol,'li',c[7]);add(ol,'li',c[8])
    const label=(c[9]?'Tandem · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
-   if([100289,100290,100291,100292,200533,200536,200539,200542,300727,300730,300733,300738].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc565-576.html#card-'+c[0]
+   if([100293,100295,100296,100297,200545,200549,200552,200555,300741,300744,300747,300773].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc577-588.html#card-'+c[0]
+   else if([100289,100290,100291,100292,200533,200536,200539,200542,300727,300730,300733,300738].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc565-576.html#card-'+c[0]
    else if(c[0]>=410181&&c[0]<=410252)add(a,'a',label+' ansehen').href=(37+Math.floor((c[0]-410181)/24))+'.html#c'+c[0]
    else add(a,'small',label)
   }
