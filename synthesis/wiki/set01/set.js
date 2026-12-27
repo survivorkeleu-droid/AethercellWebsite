@@ -14,7 +14,8 @@
    add(a,'h2',c[1]);add(a,'div',colors(c)+' · Schrift '+band[c[5]])
    add(a,'p','Aktiv · '+c[7]);if(c[8])add(a,'p','Passiv · '+c[8])
    const label=(c[9]?'Passiv · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
-   if([110053,110054,110055,110056,110057,110058,200709,200712,200715,200719,200721,200723].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc709-720.html#card-'+c[0]
+   if([110059,110060,110061,110062,110063,110064,200725,200736,200737,200738,200739,200740].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc721-732.html#card-'+c[0]
+   else if([110053,110054,110055,110056,110057,110058,200709,200712,200715,200719,200721,200723].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc709-720.html#card-'+c[0]
    else if([110047,110048,110049,110050,110051,110052,200688,200694,200697,200700,200703,200706].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc697-708.html#card-'+c[0]
    else if([110041,110042,110043,110044,110045,110046,200662,200665,200668,200679,200682,200685].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc685-696.html#card-'+c[0]
    else if([110036,110037,110038,110039,110040,200651,200654,200656,200659,300893,300894,300895].includes(+c[0]))add(a,'a',label+' ansehen').href='../cards/full/uc673-684.html#card-'+c[0]
