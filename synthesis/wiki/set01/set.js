@@ -1,0 +1,31 @@
+(()=>{
+ const el=id=>document.getElementById(id),grid=document.querySelector('section'),names=['Rot','Orange','Gelb','Grün','Türkis','Blau','Indigo'],type={character:'Charakter',spell:'Zauber',follower:'Verbündeter'},band=['Grau','Weiß','Grün','Blau','Lila','Orange','Türkis','Gold']
+ const colors=c=>c[4].map(i=>names[i]).join(' → ')||'Neutral'
+ const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[9]?'Tandem':''].join(' ').toLowerCase())
+ let start=0,rows=[]
+ function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+ function show(){
+  grid.replaceChildren()
+  el('prev').disabled=start===0;el('next').disabled=start+24>=rows.length
+  document.querySelector('output').textContent=rows.length?(start+1)+'–'+Math.min(start+24,rows.length)+' / '+rows.length:'Keine Treffer'
+  for(const c of rows.slice(start,start+24)){
+   const a=add(grid,'article','')
+   add(a,'small',c[0]+' · '+c[2]+' · '+type[c[3]])
+   add(a,'h2',c[1]);add(a,'div',colors(c)+' · Schrift '+band[c[5]])
+   const ol=add(a,'ol','');add(ol,'li',c[7]);add(ol,'li',c[8])
+   const label=(c[9]?'Tandem · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
+   if(c[0]>=410181&&c[0]<=410252)add(a,'a',label+' ansehen').href=(37+Math.floor((c[0]-410181)/24))+'.html#c'+c[0]
+   else add(a,'small',label)
+  }
+ }
+ function filter(){
+  const q=el('query').value.toLowerCase().trim().split(/\s+/),r=el('rarity').value,b=el('art').value
+  rows=set01.filter((c,i)=>(!r||c[2]===r)&&(!b||+c[6]===+b)&&q.every(x=>search[i].includes(x)))
+  start=0;show()
+ }
+ document.querySelector('form').onsubmit=e=>e.preventDefault()
+ document.querySelector('form').oninput=filter
+ el('next').onclick=()=>{start+=24;show()}
+ el('prev').onclick=()=>{start-=24;show()}
+ filter()
+})()
