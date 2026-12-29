@@ -7,7 +7,7 @@ function paintUC(map){
  for(const k of Object.keys(cache))if(+k!==current)delete cache[k]
 }
 function matches(c){
- return (!count.value||c[3].length===+count.value)&&(c[0]+' '+c[1]).toLowerCase().includes(query.value.toLowerCase().trim())
+ return (!count.value||c[3].length===+count.value)&&(c[0]+' '+c[1]+' '+c[4]).toLowerCase().includes(query.value.toLowerCase().trim())
 }
 function render(){
  const hash=location.hash.slice(1),id=hash.split('-')[1]
@@ -34,7 +34,7 @@ function render(){
  }
  const list=cards.slice(g*32,g*32+32).filter(matches)
  if(main.dataset.loaded!==String(g)||grid.children.length!==list.length||list.some(([key])=>!document.getElementById('card-'+key))){
-  grid.innerHTML=list.map(([key,name,html])=>'<article id="card-'+key+'"><a class="open" aria-label="'+name+' vergrößern" href="#zoom-'+key+'">'+html.replace('src="@"','src="data:image/webp;base64,'+cache[g][key]+'"')+'</a><div class="zoom" id="zoom-'+key+'"><a href="#card-'+key+'">Schließen ×</a></div></article>').join('')
+  grid.innerHTML=list.map(([key,name,html,colors,rules])=>'<article id="card-'+key+'"><a class="open" aria-label="'+name+' vergrößern" href="#zoom-'+key+'">'+html.replace('src="@"','src="data:image/webp;base64,'+cache[g][key]+'"')+'</a><div class="zoom" id="zoom-'+key+'"><a href="#card-'+key+'">Schließen ×</a></div>'+ (rules?'<p>'+rules.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</p>':'')+'</article>').join('')
  }
  main.dataset.loaded=g
  if(hash.startsWith('card-'))document.getElementById(hash)?.scrollIntoView({block:'center'})

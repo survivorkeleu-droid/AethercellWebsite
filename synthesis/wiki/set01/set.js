@@ -1,7 +1,7 @@
 (()=>{
  const el=id=>document.getElementById(id),grid=document.querySelector('section'),names=['Rot','Orange','Gelb','Grün','Türkis','Blau','Indigo'],type={character:'Charakter',spell:'Zauber',follower:'Verbündeter'},band=['Grau','Weiß','Grün','Blau','Lila','Orange','Türkis','Gold']
  const colors=c=>c[4].map(i=>names[i]).join(' → ')||'Neutral'
- const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[9]?'Passiv':''].join(' ').toLowerCase())
+ const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[10],c[9]?'Passiv':''].join(' ').toLowerCase())
  let start=0,rows=[]
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
  function show(){
@@ -13,6 +13,7 @@
    add(a,'small',c[0]+' · '+c[2]+' · '+type[c[3]])
    add(a,'h2',c[1]);add(a,'div',colors(c)+' · Schrift '+band[c[5]])
    add(a,'p','Aktiv · '+c[7]);if(c[8])add(a,'p','Passiv · '+c[8])
+   if(c[10])add(a,'p',c[10])
    const label=(c[9]?'Passiv · ':'')+(c[6]?'Eigenes Motiv':'Ersatzgrafik')
    if(c[2]==='UC')add(a,'a','Vollständige Karte').href='../uc/#card-'+c[0]
    else if(c[0]>=410181&&c[0]<=410252)add(a,'a',label+' ansehen').href=(37+Math.floor((c[0]-410181)/24))+'.html#c'+c[0]
