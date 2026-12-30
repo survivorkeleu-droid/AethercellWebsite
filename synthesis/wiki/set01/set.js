@@ -1,5 +1,5 @@
 (()=>{
- const el=id=>document.getElementById(id),grid=document.querySelector('section'),names=['Rot','Orange','Gelb','Grün','Türkis','Blau','Indigo'],type={character:'Charakter',spell:'Zauber',follower:'Verbündeter'},band=['Grau','Weiß','Grün','Blau','Lila','Orange','Türkis','Gold']
+ const el=id=>document.getElementById(id),grid=document.querySelector('section'),names=['Rot','Orange','Gelb','Grün','Türkis','Blau','Indigo'],type={relic:'Relikt',aura:'Aura',character:'Charakter',spell:'Zauber',follower:'Verbündeter'},band=['Grau','Weiß','Grün','Blau','Lila','Orange','Türkis','Gold']
  const colors=c=>c[4].map(i=>names[i]).join(' → ')||'Neutral'
  const search=set01.map(c=>[c[0],c[1],type[c[3]],colors(c),c[7],c[8],c[10],c[9]?'Passiv':''].join(' ').toLowerCase())
  let start=0,rows=[]
